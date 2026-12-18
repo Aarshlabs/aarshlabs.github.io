@@ -191,11 +191,25 @@
     .footer-top { color: var(--accent-dark); }
 
     /* Motion */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s var(--ease), transform .75s var(--ease); }
-    .reveal.in { opacity: 1; transform: translateY(0); }
+    .reveal { opacity: 0; transform: translateY(30px) scale(.985); filter: blur(5px); transition: opacity .85s var(--ease), transform .85s var(--ease), filter .85s var(--ease); will-change: opacity, transform; }
+    .reveal.in { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
     .delay-1 { transition-delay: .08s; }.delay-2 { transition-delay: .16s; }.delay-3 { transition-delay: .24s; }
+    .project:nth-child(2) { transition-delay: .10s; }.project:nth-child(3) { transition-delay: .18s; }.project:nth-child(4) { transition-delay: .26s; }
+    .stage-ring { animation: ringDrift 34s linear infinite; }
+    .stage-backdrop { animation: backdropPulse 8s ease-in-out infinite; }
+    .orbit-one { animation: orbitFloat 6.5s ease-in-out infinite; }
+    .orbit-two { animation: orbitFloat 7.5s ease-in-out -2s infinite reverse; }
+    .tool-symbol { transition: transform .35s var(--ease), background .35s, color .35s; }
+    .tool-card:hover .tool-symbol { transform: translateY(-3px) rotate(-8deg) scale(1.08); background: var(--lime); color: var(--ink); }
+    .nav-links a:not(.nav-contact) { position: relative; }
+    .nav-links a:not(.nav-contact)::after { content: ''; position: absolute; left: 0; right: 100%; bottom: -7px; height: 1px; background: var(--accent); transition: right .28s var(--ease); }
+    .nav-links a:not(.nav-contact):hover::after { right: 0; }
+    .progress { box-shadow: 0 0 10px rgba(255,101,74,.35); }
     @keyframes hoverCard { 0%,100%{transform:translateY(0) rotate(3deg)} 50%{transform:translateY(-12px) rotate(1deg)} }
     @keyframes barsIn { from{transform:scaleY(.08);opacity:.2} to{transform:scaleY(1);opacity:.88} }
+    @keyframes ringDrift { from{transform:rotate(-17deg)} to{transform:rotate(343deg)} }
+    @keyframes backdropPulse { 0%,100%{transform:scale(.98);opacity:.72} 50%{transform:scale(1.035);opacity:.9} }
+    @keyframes orbitFloat { 0%,100%{translate:0 0} 50%{translate:0 -9px} }
 
     @media (max-width: 960px) {
       .hero-grid { grid-template-columns: 1fr .9fr; gap: 22px; }
@@ -393,9 +407,7 @@
           <article class="edu-row"><div class="edu-period">Currently pursuing</div><div class="edu-main"><h3>Postgraduate Program — Data Science &amp; Analytics with Generative AI</h3><p>Imarticus Learning · Mumbai</p></div><div class="edu-score">CGPA 9.2 / 10</div></article>
           <article class="edu-row"><div class="edu-period">Postgraduate degree</div><div class="edu-main"><h3>MBA — Business Analytics</h3><p>Edgewood College · USA</p></div><div class="edu-score">GPA 8.5 / 10</div></article>
           <article class="edu-row"><div class="edu-period">2021 — 2024</div><div class="edu-main"><h3>Bachelor of Business Administration — Finance</h3><p>Prestige Institute of Management &amp; Research · Indore</p></div><div class="edu-score">CGPA 7.23 / 10</div></article>
-          <article class="edu-row"><div class="edu-period">2021</div><div class="edu-main"><h3>Senior Secondary — Class XII</h3><p>South Indian Cultural Association Senior Secondary School · Indore</p></div><div class="edu-score">77.5%</div></article>
         </div>
-        <p class="education-footnote">EDUCATION DETAILS ARE PRESENTED AS SHARED; PLEASE CHECK THE FINAL WORDING BEFORE PUBLISHING.</p>
       </div>
     </section>
 
@@ -450,7 +462,7 @@
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+      }, { threshold: 0.10, rootMargin: '0px 0px -45px 0px' });
       document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
     } else {
       document.querySelectorAll('.reveal').forEach(element => element.classList.add('in'));
