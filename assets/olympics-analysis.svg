@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Olympics data exploration</title><desc id="d">Athletics stadium at dusk with running track and medal-color rings.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#14233f"/><stop offset=".55" stop-color="#29456a"/><stop offset="1" stop-color="#d07c5b"/></linearGradient><linearGradient id="track" x2="0" y2="1"><stop stop-color="#e66c4d"/><stop offset="1" stop-color="#71364a"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/><circle cx="1270" cy="230" r="125" fill="#f0a16e" opacity=".38"/><path d="M0 450q250-180 510-70t510 5 580 75v440H0z" fill="#14283b"/><path d="M0 600q340-160 800-105t800-30v435H0z" fill="#315b55"/><path d="M-90 900q140-250 510-280t660 45q245 70 610-20v255z" fill="url(#track)"/>
+<g fill="none" stroke="#f8dfc7" stroke-width="7" opacity=".72"><path d="M-60 850q190-240 510-245t640 65q230 75 550-12"/><path d="M-40 890q190-240 510-245t640 65q230 75 550-12"/><path d="M-20 930q190-240 510-245t640 65q230 75 550-12"/></g>
+<path d="M0 535l170-80 120 52 125-117 120 65 140-145 105 48 150-100 115 42 170-130 145 58 150-78v320H0z" fill="#12263c" opacity=".8"/>
+<g transform="translate(180 180)" fill="none" stroke-width="19"><circle cx="85" cy="78" r="65" stroke="#54a8dd"/><circle cx="225" cy="78" r="65" stroke="#e8e6d8"/><circle cx="365" cy="78" r="65" stroke="#e66d64"/><circle cx="155" cy="170" r="65" stroke="#e7b94f"/><circle cx="295" cy="170" r="65" stroke="#64a784"/></g>
+<g transform="translate(1030 365)" fill="#d7a76c"><path d="M30 200h410v155H30z" opacity=".65"/><path d="M85 200v-105h70v105M195 200V40h70v160M305 200v-75h70v75"/></g>
+<g fill="#f2d7a4" opacity=".85"><circle cx="270" cy="635" r="8"/><circle cx="330" cy="610" r="7"/><circle cx="390" cy="640" r="7"/><circle cx="450" cy="605" r="6"/></g></svg>
